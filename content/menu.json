@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-16T02:07:36.162Z",
+  "syncedAt": "2026-12-16T15:14:15.294Z",
   "currency": "IDR",
   "categories": [
     {
@@ -447,16 +447,9 @@
         {
           "id": "358",
           "sortOrder": 999,
-          "name": "A5 Brown Croco Journal",
-          "price": 500000,
-          "photo": null
-        },
-        {
-          "id": "357",
-          "sortOrder": 999,
-          "name": "A5 Red Croco Journal",
-          "price": 500000,
-          "photo": null
+          "name": "A5 White Textured Plain",
+          "price": 700000,
+          "photo": "https://joinposter.com/upload/pos_cdb_394807/menu/product_1797415151_358.jpeg"
         }
       ]
     }
