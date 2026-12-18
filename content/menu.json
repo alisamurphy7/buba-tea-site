@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-16T15:14:15.294Z",
+  "syncedAt": "2026-12-18T18:43:08.681Z",
   "currency": "IDR",
   "categories": [
     {
@@ -437,19 +437,6 @@
           "name": "Tuna Poke Bowl",
           "price": 139000,
           "photo": "https://joinposter.com/upload/pos_cdb_394807/menu/product_1791294790_332.png"
-        }
-      ]
-    },
-    {
-      "id": "23",
-      "name": "DIY Journals",
-      "items": [
-        {
-          "id": "358",
-          "sortOrder": 999,
-          "name": "A5 White Textured Plain",
-          "price": 700000,
-          "photo": "https://joinposter.com/upload/pos_cdb_394807/menu/product_1797415151_358.jpeg"
         }
       ]
     }
